@@ -1,0 +1,46 @@
+{
+  "meses_historicos": 72,
+  "desde": "2021-01",
+  "hasta": "2026-12",
+  "parametros": {
+    "alfa": 0.1,
+    "beta": 0.1,
+    "gamma": 0.1
+  },
+  "validacion_holt_winters": {
+    "mae": 28079.23,
+    "rmse": 47547.01,
+    "mape": 0.0331
+  },
+  "validacion_ingenuo_estacional": {
+    "mae": 78036.3,
+    "rmse": 92162.88,
+    "mape": 0.1008
+  },
+  "pronostico": [
+    {
+      "mes": "2027-01",
+      "ventas_estimadas": 726197.58
+    },
+    {
+      "mes": "2027-02",
+      "ventas_estimadas": 721483.06
+    },
+    {
+      "mes": "2027-03",
+      "ventas_estimadas": 781272.63
+    },
+    {
+      "mes": "2027-04",
+      "ventas_estimadas": 780069.83
+    },
+    {
+      "mes": "2027-05",
+      "ventas_estimadas": 820021.49
+    },
+    {
+      "mes": "2027-06",
+      "ventas_estimadas": 836610.87
+    }
+  ]
+}
